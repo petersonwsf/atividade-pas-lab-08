@@ -61,8 +61,8 @@ function App() {
               <h2>Informações sobre {cidadeSelecionada.nome}</h2>
               <p><span>Nome:</span> {cidadeSelecionada.nome}</p>
               <p><span>Microrregião</span> {cidadeSelecionada.microrregiao?.nome ?? 'Indisponível'}</p>
-              <p><span>Mesorregião:</span> {cidadeSelecionada.microregiao?.mesorregiao ?? 'Indisponível' }</p>
-              <p><span>Estado:</span> {cidadeSelecionada.microregiao?.mesorregiao?.UF?.nome ?? 'Indisponível'}</p>
+              <p><span>Mesorregião:</span> {cidadeSelecionada.microrregiao?.mesorregiao?.nome ?? 'Indisponível' }</p>
+              <p><span>Estado:</span> {cidadeSelecionada.microrregiao?.mesorregiao?.UF?.nome ?? 'Indisponível'}</p>
             </div>
           )}
         </>
